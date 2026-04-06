@@ -136,4 +136,4 @@ MIT — 自由使用、修改、分发。
 
 ---
 
-**蒸馏者**：[灵爪智能](https://github.com/lingzhua) · 使用 [女娲.skill](https://github.com/alchaincyf/nuwa-skill) 蒸馏
+**Made by [灵爪智能 · Claw Intelligence](https://github.com/lingzhua)**
